@@ -1,1 +1,7 @@
-x
+8/25/2022-------------------------
+ADDED: Created and implemented the About form
+ADDED: About form - Displays current version of the app
+ADDED: About form - Checks for updated versions of the app
+ADDED: About form - A button with the Environment Manager logo - clicking this will prompt the user to install the latest version of the app
+ADDED: About form - Links to pages for the project were added
+ADDED: On launch of SalesPad, if there is a new version of the app the user will be prompted to update to the new version
