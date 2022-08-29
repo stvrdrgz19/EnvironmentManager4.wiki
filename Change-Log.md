@@ -1,12 +1,14 @@
-8/29/2022-------------------------
+8/29/2022-----------------------------------------------------------------------------------------------------------------------------
+
 1.0.17.0
+
 UPDATED: Users should no longer be able to open duplicate forms
 
 UPDATED: Tabbing should be better in each form
 
 UPDATED: The show/hide button for SQL Password Settings has been updated to have actual icons
 
-8/25/2022-------------------------
+8/25/2022-----------------------------------------------------------------------------------------------------------------------------
 
 ADDED: Created and implemented the About form
 
