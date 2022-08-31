@@ -1,5 +1,11 @@
 8/31/2022-----------------------------------------------------------------------------------------------------------------------------
 
+1.0.29.0
+
+FIXED: Installing DataCollection DLLs should no longer cause DC to blow up (Properly renaming them on copy now).
+
+8/31/2022-----------------------------------------------------------------------------------------------------------------------------
+
 1.0.28.0
 
 FIXED: Clicking the Install button > Closing the OpenFileDialog window and then clicking the install button again would not re-launch the OpenFileDialog window. This was introduced in 1.0.18.0 "Users should no longer be able to open duplicate forms". Clearing out the form instance variable when closing the OpenFileDialog window now.
