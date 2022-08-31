@@ -1,3 +1,13 @@
+8/31/2022-----------------------------------------------------------------------------------------------------------------------------
+
+1.0.28.0
+
+FIXED: Clicking the Install button > Closing the OpenFileDialog window and then clicking the install button again would not re-launch the OpenFileDialog window. This was introduced in 1.0.18.0 "Users should no longer be able to open duplicate forms". Clearing out the form instance variable when closing the OpenFileDialog window now.
+
+1.0.27.0
+
+UPDATED: Minor adjustments in preparation for demo
+
 8/29/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.19.0 - 1.0.26.0
