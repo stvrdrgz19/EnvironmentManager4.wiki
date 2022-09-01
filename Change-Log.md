@@ -1,3 +1,11 @@
+9/1/2022-----------------------------------------------------------------------------------------------------------------------------
+
+1.0.30.0
+
+FIXED: Launch build should now successfully display installed custom modules for non-SalesPad products. 
+
+UPDATED: Non-Steve users now have access to the "Regenerate Core Modules File" "Tool" option. This replaces the existing CoreModules.json file residing in ..\Environment Manager\Files with an updated version. 
+
 8/31/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.29.0
