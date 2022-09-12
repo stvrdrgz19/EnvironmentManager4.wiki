@@ -1,3 +1,13 @@
+9/12/2022-----------------------------------------------------------------------------------------------------------------------------
+
+1.0.31.0
+
+ADDED: Added version number to the main form for quick reference
+
+UPDATED: Copying DLLs from the Build Installs form now trims the x86/x64 versions and file extensions
+
+FIXED: Launch Build > ShipCenter no longer displays core modules in the DLLs listbox
+
 9/1/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.30.0
