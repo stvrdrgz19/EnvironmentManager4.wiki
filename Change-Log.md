@@ -8,6 +8,8 @@ UPDATED: Copying DLLs from the Build Installs form now trims the x86/x64 version
 
 FIXED: Launch Build > ShipCenter no longer displays core modules in the DLLs listbox
 
+FIXED: Launch Build > SalesPad Mobile no longer displays any DLLs, since there aren't any extended/custom DLLs for that project at this time
+
 9/1/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.30.0
