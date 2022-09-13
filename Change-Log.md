@@ -1,5 +1,11 @@
 9/13/2022-----------------------------------------------------------------------------------------------------------------------------
 
+1.0.33.0
+
+FIXED: Delete Builds now no longer throws object reference error do to product name change
+
+9/13/2022-----------------------------------------------------------------------------------------------------------------------------
+
 1.0.32.0
 
 UPDATED: Updated product names / Configurations.json / CoreModules.json to reflect this
