@@ -1,8 +1,18 @@
+9/14/2022-----------------------------------------------------------------------------------------------------------------------------
+
+1.0.34.0
+
+ADDED: Settings - Added a "Save & Exit" (btnSaveExit) button that combines the functionality of the "Save" button and the "Exit" button
+
+REMOVED: Settings - btnSave (Removed the "Save" button from the Settings Screen)
+
+REMOVED: Settings - btnExit (Removed the "Exit" button from the Settings Screen)
+
 9/13/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.33.0
 
-FIXED: Delete Builds now no longer throws object reference error do to product name change
+FIXED: Delete Builds now no longer throws object reference error due to product name change
 
 9/13/2022-----------------------------------------------------------------------------------------------------------------------------
 
