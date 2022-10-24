@@ -1,6 +1,7 @@
 10/24/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.35.0
+
 REMOVED: Settings - Database List
 
 UPDATED: Reset Database Version now pulls db list from stored SQL server connection, not settings
