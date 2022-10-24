@@ -1,3 +1,18 @@
+10/24/2022-----------------------------------------------------------------------------------------------------------------------------
+
+1.0.35.0
+REMOVED: Settings - Database List
+
+UPDATED: Reset Database Version now pulls db list from stored SQL server connection, not settings
+
+UPDATED: New/Overwrite Database now queries the stored SQL Server connection for databases to backup
+
+UPDATED: Restore Database now queries the selected backup file for database files
+
+FIXED: Added Vertical scrollbars to New Backup and Edit Description Forms
+
+FIXED: The Business Analyzer folder will no longer appear for GP Installations
+
 9/14/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.34.0
