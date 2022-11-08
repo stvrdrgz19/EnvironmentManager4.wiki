@@ -1,3 +1,23 @@
+11/08/2022-----------------------------------------------------------------------------------------------------------------------------
+
+1.0.36.0
+
+REMOVED: The "Stop All" Services button was replaced with a "Restart Service(s)" one that now restarts the selected service(s)
+
+ADDED: New Setting "Run sppResetDatabase after restore" - if enabled, will run this proc to reset the db version for the selected db after restoring a backup
+
+ADDED: New Setting "Database to Reset/Update" - The target database to reset for the above setting, and the target database used to run the db update for when installing SalesPad builds (if the option is selected on install). If nothing is set here, it defaults to "TWO"
+
+UPDATED: SQL Password setting label was updated, was missing a space and colon
+
+UPDATED: Update Database Description no longer prepends "Updated on" Text to the top of the description
+
+UPDATED: Launch Build now supports deleting DLLs from installed builds with a warning
+
+UPDATED: Start Service button was renamed to Start Service(s). This also now supports multi-select
+
+UPDATED: Stop Service button was renamed to Stop Service(s). This also now supports multi-select 
+
 10/24/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.35.0
