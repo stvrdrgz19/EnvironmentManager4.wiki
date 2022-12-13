@@ -1,3 +1,15 @@
+12/13/2022-----------------------------------------------------------------------------------------------------------------------------
+
+1.0.38.0
+
+ADDED: Versioning for Settings File. This should make updating its layout easier to roll out in the future.
+
+UPDATED: Removed Core Modules file generation/calls. Core Modules lists are now stored in code, which should prevent getting out of sync.
+
+UPDATED: Now detect and delete pass/fail database update logs that are generated when running the database update for SalesPad on Install.
+
+UPDATED: Now display a failed database update message when the database update for SalesPad fails when running the update on Install.
+
 11/28/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.37.0
