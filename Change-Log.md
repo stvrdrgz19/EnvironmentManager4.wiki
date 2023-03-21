@@ -1,3 +1,13 @@
+03/21/2023-----------------------------------------------------------------------------------------------------------------------------
+
+1.0.44.0
+
+ADDED: Beta Waterbot (currently disabled while some kinks are getting worked out)
+
+UPDATED: Replaced some strings with constants
+
+FIXED: Moved/re-wrote some of the SQL stuff, better handle not being connected to the SP network
+
 12/13/2022-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.38.0
