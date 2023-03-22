@@ -1,3 +1,11 @@
+03/22/2023-----------------------------------------------------------------------------------------------------------------------------
+
+1.0.45.0
+
+UPDATED: Waterbot now uses windows toast notifications and is visible again
+
+UPDATED: ListView grids now sort date columns by date as expected, instead of numerically. 
+
 03/21/2023-----------------------------------------------------------------------------------------------------------------------------
 
 1.0.44.0
