@@ -1,6 +1,6 @@
 10/27/2025-----------------------------------------------------------------------------------------------------------------------------
 
-1.1.1.1
+1.1.2.0
 
 FIXED: Exceptions thrown when `Overwrite DB` or `New DB Backup` actions of Database Management will no longer silently throw and log the exception, instead, the Exception Form will be shown (the exception will still be logged to the log file).
 
