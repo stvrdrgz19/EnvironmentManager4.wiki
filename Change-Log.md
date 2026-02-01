@@ -1,3 +1,55 @@
+01/31/2026-----------------------------------------------------------------------------------------------------------------------------
+
+1.1.4.0
+
+### Database Management – Changes & Removals
+
+**REMOVED** `Run sppResetDatabase after restore` setting from Database Management.
+
+**REMOVED** `Database to Reset/Update` setting from Database Management
+
+**REMOVED** Reset Database Version checkbox from the Install form.
+
+**UPDATED** The Reset Database Version tool now requires the user to explicitly select a database.
+
+### UI & Form Updates
+
+**ADDED** Database combobox to the Install form.
+
+**ADDED** Database combobox to the Launch Build form.
+
+**UPDATED** Button label Restore DB → Restore DB Backup.
+
+**UPDATED** Button label Overwrite DB → Overwrite DB Backup.
+
+**UPDATED** Button label New DB Backup → Create DB Backup.
+
+**UPDATED** Form name New Database Backup → Create Database Backup.
+
+**REMOVED** Confirmation prompt when selecting Create DB Backup.
+
+### Database Backup/Restore/Overwrite UI Enhancements
+
+**UPDATED** Backup Name and Description fields moved into a `Backup Details` group box.
+
+**ADDED** `Databases to Include` group box below Backup Details.
+
+**ADDED** `Check All` button to select all databases in the lvDatabase list view.
+
+**ADDED** `Uncheck All` button to deselect all databases in the lvDatabase list view.
+
+**ADDED** Read-only label displaying the configured SQL Server connection.
+
+**ADDED** List view displaying all available databases for the configured SQL Server connection.
+
+### Behavior Improvements & Bug Fixes
+
+**FIXED** Database Management no longer throws an exception when a database backup is missing a description.txt file.
+
+**UPDATED** Restore DB Backup, Overwrite DB Backup, and Create DB Backup actions now allow users to select specific databases to back up or restore.
+
+**FIXED** Exceptions are no longer thrown when restoring databases that do not exist in the local environment.
+
 12/12/2025-----------------------------------------------------------------------------------------------------------------------------
 
 1.1.3.0
