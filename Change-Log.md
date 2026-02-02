@@ -1,5 +1,14 @@
 01/31/2026-----------------------------------------------------------------------------------------------------------------------------
 
+1.1.5.0
+
+**UPDATED** Exceptions are now logged to the `Log.txt` file in a way where new exceptions are prepended to the beginning of the log, so newer exceptions appear first.
+
+**ADDED** An `Exception Log` form, available from the `Tools` menu. Clicking on this option will open the form, loading the contents of the `Log.txt` file. The user can then press the `Open File` button to open the `Log.txt` file, or press the `Close` button to close the form. 
+
+
+01/31/2026-----------------------------------------------------------------------------------------------------------------------------
+
 1.1.4.0
 
 ### Database Management – Changes & Removals
