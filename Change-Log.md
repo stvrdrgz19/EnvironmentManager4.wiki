@@ -1,3 +1,19 @@
+06/12/2026-----------------------------------------------------------------------------------------------------------------------------
+
+2.0.0.0
+
+**REMOVED** The Help option under the Help menu was removed, anything that would have been featured here can instead be shown on the About page.
+
+**REMOVED** The Project link on the About Form.
+
+**ADDED** The Team section on the About Form, as well as a link to my github.
+
+**ADDED** A new Reload option from the File menu. Clicking on this option will reload Environment Manager according to Settings Values.
+
+**UPDATED** Environment Manager Settings are no longer stored in a Settings.json file, instead, they are written to and read from built-in application settings. The first time this build or later builds are opened, if there are existing Settings.json settings being used, they will be migrated to application settings, and the Settings.json file will get deleted.
+
+**FIXED** Environment Manager no longer blows up when trying to install ShipCenter builds.
+
 01/31/2026-----------------------------------------------------------------------------------------------------------------------------
 
 1.1.5.0
