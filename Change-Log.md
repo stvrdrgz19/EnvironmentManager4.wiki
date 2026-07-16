@@ -1,6 +1,6 @@
 07/16/2026-----------------------------------------------------------------------------------------------------------------------------
 
-2.0.0.0
+2.0.0
 
 **REMOVED** The Help option under the Help menu was removed, anything that would have been featured here can instead be shown on the About page.
 
