@@ -14,6 +14,8 @@
 
 **FIXED** Environment Manager no longer blows up when trying to install ShipCenter builds.
 
+**FIXED** Environment Manager no longer blows up when launching or accessing the About page when not connected to the Cavallo Network or VPN (it was trying to retrieve the latest build version from the fileserver and would throw an exception if it couldn't access it)
+
 01/31/2026-----------------------------------------------------------------------------------------------------------------------------
 
 1.1.5.0
